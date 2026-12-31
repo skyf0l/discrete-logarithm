@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798459816417,
+  "lastUpdate": 1798722709608,
   "repoUrl": "https://github.com/skyf0l/discrete-logarithm",
   "entries": {
     "Instruction counts": [
@@ -5511,6 +5511,265 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/skyf0l/discrete-logarithm/commit/ff9be91a6707c84184cdab9546032254a0a99ad4"
         },
         "date": 1798459816058,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "e2e::e2e::solve::digits_108",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "e2e::e2e::solve::n_2456747",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "e2e::e2e::solve::n_32942478",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "e2e::e2e::solve::n_5779",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "e2e::e2e::solve::n_587",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "e2e::e2e::solve::two_large_primes",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::composite_order::pohlig_hellman::digits_108",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::composite_order::pohlig_hellman::n_32942478",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::composite_order::pohlig_hellman::prime_power_order",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::factorization::factor::large_prime_cofactor",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::factorization::factor::large_prime_squared",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::factorization::factor::medium_prime_powers",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::factorization::factor::small",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::factorization::factor::smooth",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::factorization::factor::two_large_primes",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::factorization::index_calculus_smoothness::not_smooth",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::factorization::index_calculus_smoothness::smooth",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::n_order_group::element_order::composite",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::n_order_group::element_order::digits_108",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::n_order_group::element_order::power_of_two",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::n_order_group::order::composite",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::n_order_group::order::prime",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::n_order_group::order::prime_power",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::index_calculus::n_47747730623",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::index_calculus::n_633383",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::index_calculus::n_941762639",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::index_calculus::n_983",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::index_calculus::n_999231337607",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_index_calculus::bits_28",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_index_calculus::bits_32",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_index_calculus::bits_34",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_index_calculus::bits_36",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_index_calculus::bits_40",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_index_calculus::bits_42",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_index_calculus::bits_46",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_pollard_rho::bits_28",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_pollard_rho::bits_32",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_pollard_rho::bits_34",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_pollard_rho::bits_36",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_pollard_rho::bits_40",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_pollard_rho::bits_42",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_pollard_rho::bits_46",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_shanks_steps::bits_28",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_shanks_steps::bits_32",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_shanks_steps::bits_34",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_shanks_steps::bits_36",
+            "value": 0,
+            "unit": "instructions"
+          },
+          {
+            "name": "ops::prime_order::prime_order_shanks_steps::bits_40",
+            "value": 0,
+            "unit": "instructions"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "distinct": true,
+          "id": "7c2160006d8598446702d7f102ae9bcc6c4c3e81",
+          "message": "chore(deps): update rust crate thiserror to v2.0.28",
+          "timestamp": "2026-12-31T13:10:06Z",
+          "tree_id": "069e8260665cd40e106bf602450d6516171851f2",
+          "url": "https://github.com/skyf0l/discrete-logarithm/commit/7c2160006d8598446702d7f102ae9bcc6c4c3e81"
+        },
+        "date": 1798722709257,
         "tool": "customSmallerIsBetter",
         "benches": [
           {
